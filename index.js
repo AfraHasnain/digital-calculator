@@ -25,11 +25,11 @@ if (choice === "1") {
   console.log(chalk.green(`\nResult of Multiplication: ${result}`));
 } else if (choice === "4") {
   if (num2 === 0) {
-    console.log(chalk.red("\nError! 0 se divide nahi kar sakte!"));
+    console.log(chalk.red("\nError! Cannot divide by zero!"));
   } else {
     const result = num1 / num2;
     console.log(chalk.green(`\nResult of Division: ${result}`));
   }
 } else {
-  console.log(chalk.red("\nWrong Choice! 1 se 4 tak likho."));
+  console.log(chalk.red("\nWrong Choice! Write from 1 to 4."));
 }
